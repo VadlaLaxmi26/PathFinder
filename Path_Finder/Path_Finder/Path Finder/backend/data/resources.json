@@ -1,0 +1,74 @@
+[
+  {
+    "id": "dl_fundamentals",
+    "title": "Deep Learning Fundamentals",
+    "type": "course",
+    "skill": "deep_learning",
+    "difficulty": "Intermediate",
+    "estimated_hours": 12,
+    "description": "Learn neural networks, backpropagation, optimization and deep learning fundamentals."
+  },
+  {
+    "id": "nlp_fundamentals",
+    "title": "Natural Language Processing Fundamentals",
+    "type": "course",
+    "skill": "nlp",
+    "difficulty": "Intermediate",
+    "estimated_hours": 10,
+    "description": "Learn text preprocessing, tokenization, language representations and NLP fundamentals."
+  },
+  {
+    "id": "transformers_course",
+    "title": "Understanding Transformers",
+    "type": "course",
+    "skill": "transformers",
+    "difficulty": "Advanced",
+    "estimated_hours": 12,
+    "description": "Understand attention mechanisms and transformer architectures."
+  },
+  {
+    "id": "llm_fundamentals",
+    "title": "Large Language Models",
+    "type": "course",
+    "skill": "llms",
+    "difficulty": "Advanced",
+    "estimated_hours": 15,
+    "description": "Learn how large language models work and how to build applications using them."
+  },
+  {
+    "id": "embeddings_fundamentals",
+    "title": "Understanding Embeddings",
+    "type": "course",
+    "skill": "embeddings",
+    "difficulty": "Intermediate",
+    "estimated_hours": 8,
+    "description": "Learn vector representations and semantic similarity."
+  },
+  {
+    "id": "rag_fundamentals",
+    "title": "Build a RAG Application",
+    "type": "course",
+    "skill": "rag",
+    "difficulty": "Advanced",
+    "estimated_hours": 12,
+    "description": "Learn retrieval augmented generation and vector search."
+  },
+  {
+    "id": "api_fundamentals",
+    "title": "Building APIs with FastAPI",
+    "type": "course",
+    "skill": "apis",
+    "difficulty": "Intermediate",
+    "estimated_hours": 8,
+    "description": "Build APIs for deploying machine learning and AI applications."
+  },
+  {
+    "id": "docker_fundamentals",
+    "title": "Docker for AI Applications",
+    "type": "course",
+    "skill": "docker",
+    "difficulty": "Intermediate",
+    "estimated_hours": 8,
+    "description": "Learn containerization and deployment fundamentals."
+  }
+]

@@ -1,0 +1,143 @@
+[
+  {
+    "id": "ai_engineer",
+    "name": "AI Engineer",
+    "description": "Builds and integrates AI-powered applications and intelligent systems.",
+    "responsibilities": [
+      "Build AI applications",
+      "Integrate machine learning models",
+      "Develop LLM applications",
+      "Deploy AI systems",
+      "Evaluate AI solutions"
+    ],
+    "industry_problems": [
+      "Customer support automation",
+      "Document intelligence",
+      "Recommendation systems",
+      "Fraud detection"
+    ],
+    "skills": {
+      "python": 5,
+      "machine_learning": 5,
+      "deep_learning": 5,
+      "nlp": 4,
+      "transformers": 4,
+      "llms": 5,
+      "embeddings": 4,
+      "rag": 5,
+      "apis": 4,
+      "docker": 3,
+      "mlops": 3
+    }
+  },
+  {
+    "id": "data_scientist",
+    "name": "Data Scientist",
+    "description": "Uses data, statistics and machine learning to solve business problems.",
+    "responsibilities": [
+      "Analyze data",
+      "Identify patterns",
+      "Build predictive models",
+      "Perform statistical analysis",
+      "Communicate insights"
+    ],
+    "industry_problems": [
+      "Customer churn prediction",
+      "Sales forecasting",
+      "Customer segmentation",
+      "Fraud detection"
+    ],
+    "skills": {
+      "python": 5,
+      "sql": 5,
+      "statistics": 5,
+      "pandas": 5,
+      "data_analysis": 5,
+      "data_visualization": 4,
+      "machine_learning": 5,
+      "model_evaluation": 4
+    }
+  },
+  {
+    "id": "ml_engineer",
+    "name": "ML Engineer",
+    "description": "Develops, deploys and maintains production machine learning systems.",
+    "responsibilities": [
+      "Develop machine learning models",
+      "Optimize models",
+      "Deploy ML systems",
+      "Build ML pipelines",
+      "Monitor production models"
+    ],
+    "industry_problems": [
+      "Real-time recommendation systems",
+      "Fraud detection",
+      "Demand prediction",
+      "Predictive maintenance"
+    ],
+    "skills": {
+      "python": 5,
+      "machine_learning": 5,
+      "deep_learning": 5,
+      "model_evaluation": 5,
+      "apis": 4,
+      "docker": 4,
+      "mlops": 5
+    }
+  },
+{
+  "id": "full_stack_developer",
+  "name": "Full Stack Developer",
+  "description": "Builds complete web applications including frontend, backend and databases.",
+  "responsibilities": [
+    "Develop user interfaces",
+    "Build backend APIs",
+    "Design and manage databases",
+    "Integrate frontend and backend",
+    "Deploy web applications"
+  ],
+  "industry_problems": [
+    "E-commerce platforms",
+    "Social media applications",
+    "Business management systems",
+    "Online learning platforms"
+  ],
+  "skills": {
+    "html": 5,
+    "css": 5,
+    "javascript": 5,
+    "react": 5,
+    "nodejs": 4,
+    "database": 4,
+    "git": 4
+  }
+},
+
+{
+  "id": "data_analyst",
+  "name": "Data Analyst",
+  "description": "Analyzes data to identify insights and support business decisions.",
+  "responsibilities": [
+    "Collect and clean data",
+    "Analyze datasets",
+    "Create reports",
+    "Build dashboards",
+    "Communicate business insights"
+  ],
+  "industry_problems": [
+    "Sales analysis",
+    "Customer behavior analysis",
+    "Business performance tracking",
+    "Market analysis"
+  ],
+  "skills": {
+    "sql": 5,
+    "excel": 5,
+    "python": 4,
+    "statistics": 4,
+    "data_analysis": 5,
+    "data_visualization": 5,
+    "pandas": 4
+  }
+}
+]

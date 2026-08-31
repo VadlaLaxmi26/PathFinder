@@ -1,0 +1,58 @@
+[
+  {
+    "id": "image_classifier",
+    "title": "Image Classification System",
+    "skill": "deep_learning",
+    "difficulty": "Intermediate",
+    "estimated_hours": 15,
+    "description": "Build and evaluate a neural network for image classification."
+  },
+  {
+    "id": "sentiment_analysis",
+    "title": "Sentiment Analysis Application",
+    "skill": "nlp",
+    "difficulty": "Intermediate",
+    "estimated_hours": 12,
+    "description": "Build an NLP system that classifies text sentiment."
+  },
+  {
+    "id": "transformer_text_classifier",
+    "title": "Transformer Text Classifier",
+    "skill": "transformers",
+    "difficulty": "Advanced",
+    "estimated_hours": 18,
+    "description": "Build a text classification system using a transformer model."
+  },
+  {
+    "id": "llm_chatbot",
+    "title": "LLM-powered Chatbot",
+    "skill": "llms",
+    "difficulty": "Advanced",
+    "estimated_hours": 20,
+    "description": "Build a conversational application using an LLM."
+  },
+  {
+    "id": "semantic_search",
+    "title": "Semantic Search Engine",
+    "skill": "embeddings",
+    "difficulty": "Intermediate",
+    "estimated_hours": 12,
+    "description": "Build a semantic search system using vector embeddings."
+  },
+  {
+    "id": "rag_document_assistant",
+    "title": "Document Q&A using RAG",
+    "skill": "rag",
+    "difficulty": "Advanced",
+    "estimated_hours": 20,
+    "description": "Build a document question-answering system using retrieval augmented generation."
+  },
+  {
+    "id": "ai_api",
+    "title": "Deploy an AI Model API",
+    "skill": "apis",
+    "difficulty": "Intermediate",
+    "estimated_hours": 10,
+    "description": "Expose an AI model through a REST API."
+  }
+]

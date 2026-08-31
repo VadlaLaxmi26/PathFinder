@@ -1,0 +1,209 @@
+[
+  {
+    "id": "python",
+    "name": "Python",
+    "category": "Programming",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "technologies": ["Python"],
+    "description": "Programming language widely used in data science, machine learning and AI."
+  },
+  {
+    "id": "sql",
+    "name": "SQL",
+    "category": "Data",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "technologies": ["MySQL", "PostgreSQL"],
+    "description": "Language used to query and manipulate structured data."
+  },
+  {
+    "id": "mathematics",
+    "name": "Mathematics",
+    "category": "Foundation",
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "technologies": [],
+    "description": "Mathematical foundations required for statistics and machine learning."
+  },
+  {
+    "id": "statistics",
+    "name": "Statistics",
+    "category": "Mathematics",
+    "difficulty": "Intermediate",
+    "prerequisites": ["mathematics"],
+    "technologies": [],
+    "description": "Statistical concepts used for data analysis, experimentation and machine learning."
+  },
+  {
+    "id": "pandas",
+    "name": "Pandas",
+    "category": "Data",
+    "difficulty": "Beginner",
+    "prerequisites": ["python"],
+    "technologies": ["Pandas"],
+    "description": "Python library used for data manipulation and analysis."
+  },
+  {
+    "id": "data_analysis",
+    "name": "Data Analysis",
+    "category": "Data",
+    "difficulty": "Intermediate",
+    "prerequisites": ["python", "pandas", "statistics"],
+    "technologies": ["Pandas"],
+    "description": "Process of examining and interpreting datasets to discover useful patterns."
+  },
+  {
+    "id": "data_visualization",
+    "name": "Data Visualization",
+    "category": "Data",
+    "difficulty": "Beginner",
+    "prerequisites": ["python", "data_analysis"],
+    "technologies": ["Matplotlib", "Plotly"],
+    "description": "Communicating patterns and insights through visual representations of data."
+  },
+  {
+    "id": "machine_learning",
+    "name": "Machine Learning",
+    "category": "AI/ML",
+    "difficulty": "Intermediate",
+    "prerequisites": ["python", "statistics", "data_analysis"],
+    "technologies": ["Scikit-learn", "XGBoost"],
+    "description": "Methods for building predictive models from data."
+  },
+  {
+    "id": "model_evaluation",
+    "name": "Model Evaluation",
+    "category": "AI/ML",
+    "difficulty": "Intermediate",
+    "prerequisites": ["machine_learning", "statistics"],
+    "technologies": ["Scikit-learn"],
+    "description": "Techniques for measuring model performance and reliability."
+  },
+  {
+  "id": "deep_learning",
+  "name": "Deep Learning",
+  "category": "AI/ML",
+  "difficulty": "Advanced",
+  "prerequisites": [
+    "python",
+    "machine_learning"
+  ],
+  "technologies": [
+    "PyTorch",
+    "TensorFlow"
+  ],
+  "estimated_hours": 20,
+  "description": "Neural-network based techniques used for advanced AI applications."
+},
+  {
+    "id": "pytorch",
+    "name": "PyTorch",
+    "category": "AI/ML",
+    "difficulty": "Advanced",
+    "prerequisites": ["python", "deep_learning"],
+    "technologies": ["PyTorch"],
+    "description": "Deep learning framework used to build and train neural networks."
+  },
+  {
+  "id": "nlp",
+  "name": "Natural Language Processing",
+  "category": "AI",
+  "difficulty": "Intermediate",
+  "prerequisites": [
+    "machine_learning",
+    "deep_learning"
+  ],
+  "technologies": [
+    "NLTK",
+    "spaCy"
+  ],
+  "estimated_hours": 15,
+  "description": "Techniques for processing and understanding human language."
+},
+  {
+  "id": "transformers",
+  "name": "Transformers",
+  "category": "Generative AI",
+  "difficulty": "Advanced",
+  "prerequisites": [
+    "deep_learning",
+    "nlp"
+  ],
+  "technologies": [
+    "Hugging Face"
+  ],
+  "estimated_hours": 15,
+  "description": "Neural architecture used by modern language and generative AI systems."
+},
+  {
+  "id": "embeddings",
+  "name": "Embeddings",
+  "category": "Generative AI",
+  "difficulty": "Intermediate",
+  "prerequisites": [
+    "machine_learning"
+  ],
+  "technologies": [
+    "Sentence Transformers"
+  ],
+  "estimated_hours": 10,
+  "description": "Vector representations used for semantic similarity and retrieval."
+},
+  {
+  "id": "llms",
+  "name": "Large Language Models",
+  "category": "Generative AI",
+  "difficulty": "Advanced",
+  "prerequisites": [
+    "transformers"
+  ],
+  "technologies": [
+    "LLMs"
+  ],
+  "estimated_hours": 20,
+  "description": "Large neural language models used for language understanding and generation."
+},
+ {
+  "id": "rag",
+  "name": "Retrieval Augmented Generation",
+  "category": "Generative AI",
+  "difficulty": "Advanced",
+  "prerequisites": [
+    "llms",
+    "embeddings"
+  ],
+  "technologies": [
+    "Vector Databases"
+  ],
+  "estimated_hours": 12,
+  "description": "Technique combining retrieval with language generation for knowledge-grounded AI."
+},
+  {
+    "id": "apis",
+    "name": "APIs",
+    "category": "Software",
+    "difficulty": "Intermediate",
+    "prerequisites": ["python"],
+    "technologies": ["REST", "FastAPI"],
+    "description": "Interfaces used to integrate software and AI systems."
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "category": "Deployment",
+    "difficulty": "Intermediate",
+    "prerequisites": [],
+    "technologies": ["Docker"],
+    "description": "Containerization technology used to package and deploy applications."
+  },
+  {
+    "id": "mlops",
+    "name": "MLOps",
+    "category": "Deployment",
+    "difficulty": "Advanced",
+    "prerequisites": ["machine_learning", "docker"],
+    "technologies": ["MLflow", "Docker"],
+    "description": "Practices for deploying, monitoring and maintaining machine learning systems."
+  }
+]

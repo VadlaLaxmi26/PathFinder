@@ -1,0 +1,37 @@
+[
+  {
+    "id": "dl_assessment",
+    "skill": "deep_learning",
+    "title": "Deep Learning Assessment",
+    "questions": 10,
+    "passing_score": 70
+  },
+  {
+    "id": "nlp_assessment",
+    "skill": "nlp",
+    "title": "NLP Assessment",
+    "questions": 10,
+    "passing_score": 70
+  },
+  {
+    "id": "transformers_assessment",
+    "skill": "transformers",
+    "title": "Transformers Assessment",
+    "questions": 10,
+    "passing_score": 70
+  },
+  {
+    "id": "llm_assessment",
+    "skill": "llms",
+    "title": "LLM Fundamentals Assessment",
+    "questions": 10,
+    "passing_score": 70
+  },
+  {
+    "id": "rag_assessment",
+    "skill": "rag",
+    "title": "RAG Assessment",
+    "questions": 10,
+    "passing_score": 70
+  }
+]
